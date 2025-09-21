@@ -1,0 +1,233 @@
+[
+  {
+    "coeff_initial": 302.0,
+    "coeff_final": 290.0,
+    "cout_ressources": 228588.0,
+    "valeur_runes": 300000.0,
+    "nb_objets": 2,
+    "profit_net": 71412.0,
+    "timestamp": "2025-08-26T00:00:06.854992",
+    "temps_session": 0.1639244318008423,
+    "rentabilite_horaire": 26138385.553202108
+  },
+  {
+    "coeff_initial": 144.0,
+    "coeff_final": 106.0,
+    "cout_ressources": 4500000.0,
+    "valeur_runes": 4280000.0,
+    "nb_objets": 20,
+    "profit_net": -220000.0,
+    "timestamp": "2025-08-26T00:13:53.375636",
+    "temps_session": 4.574858665466309,
+    "rentabilite_horaire": -2885335.0377010047
+  },
+  {
+    "coeff_initial": 167.0,
+    "coeff_final": 148.0,
+    "cout_ressources": 800000.0,
+    "valeur_runes": 2017000.0,
+    "nb_objets": 10,
+    "profit_net": 1217000.0,
+    "timestamp": "2025-08-26T16:23:54.205636",
+    "temps_session": 0,
+    "rentabilite_horaire": 0
+  },
+  {
+    "coeff_initial": 68.0,
+    "coeff_final": 59.0,
+    "cout_ressources": 2858310.0,
+    "valeur_runes": 3548244.0,
+    "nb_objets": 30,
+    "profit_net": 689934.0,
+    "timestamp": "2025-08-27T11:49:17.130486",
+    "temps_session": 4.717119189103444,
+    "rentabilite_horaire": 8775703.631916901
+  },
+  {
+    "coeff_initial": 97.0,
+    "coeff_final": 90.0,
+    "cout_ressources": 850000.0,
+    "valeur_runes": 1286000.0,
+    "nb_objets": 10,
+    "profit_net": 436000.0,
+    "timestamp": "2025-08-27T17:03:02.683198",
+    "temps_session": 0,
+    "rentabilite_horaire": 0
+  },
+  {
+    "coeff_initial": 50.0,
+    "coeff_final": 42.0,
+    "cout_ressources": 3250000.0,
+    "valeur_runes": 5453913.0,
+    "nb_objets": 50,
+    "profit_net": 2203913.0,
+    "timestamp": "2025-09-02T20:58:50.715614",
+    "temps_session": 9.221492294470469,
+    "rentabilite_horaire": 14339846.065836072
+  },
+  {
+    "coeff_initial": 105.0,
+    "coeff_final": 85.0,
+    "cout_ressources": 5310000.0,
+    "valeur_runes": 6974436.0,
+    "nb_objets": 30,
+    "profit_net": 1664436.0,
+    "timestamp": "2025-09-02T21:50:04.595043",
+    "temps_session": 4.139214332898458,
+    "rentabilite_horaire": 24126839.53238763
+  },
+  {
+    "coeff_initial": 102.0,
+    "coeff_final": 83.0,
+    "cout_ressources": 5730000.0,
+    "valeur_runes": 6839908.0,
+    "nb_objets": 30,
+    "profit_net": 1109908.0,
+    "timestamp": "2025-09-02T22:00:30.148482",
+    "temps_session": 3.8521410902341207,
+    "rentabilite_horaire": 17287653.395881355
+  },
+  {
+    "coeff_initial": 515.0,
+    "coeff_final": 434.0,
+    "cout_ressources": 2830000.0,
+    "valeur_runes": 3105284.0,
+    "nb_objets": 5,
+    "profit_net": 275284.0,
+    "timestamp": "2025-09-02T22:07:02.824753",
+    "temps_session": 3.4100574254989624,
+    "rentabilite_horaire": 4843625.176659075
+  },
+  {
+    "coeff_initial": 94.0,
+    "coeff_final": 78.0,
+    "cout_ressources": 3240000.0,
+    "valeur_runes": 4330378.0,
+    "nb_objets": 30,
+    "profit_net": 1090378.0,
+    "timestamp": "2025-09-02T22:14:56.417405",
+    "temps_session": 3.561783826351166,
+    "rentabilite_horaire": 18367953.58437618
+  },
+  {
+    "coeff_initial": 129.0,
+    "coeff_final": 108.0,
+    "cout_ressources": 3700000.0,
+    "valeur_runes": 4307868.0,
+    "nb_objets": 20,
+    "profit_net": 607868.0,
+    "timestamp": "2025-09-02T22:22:59.819127",
+    "temps_session": 4.064363177617391,
+    "rentabilite_horaire": 8973627.209510505
+  },
+  {
+    "coeff_initial": 183.0,
+    "coeff_final": 161.0,
+    "cout_ressources": 2279810.0,
+    "valeur_runes": 2859000.0,
+    "nb_objets": 10,
+    "profit_net": 579190.0,
+    "timestamp": "2025-09-02T22:30:57.358282",
+    "temps_session": 2.6992552876472473,
+    "rentabilite_horaire": 12874439.909050016
+  },
+  {
+    "coeff_initial": 159.0,
+    "coeff_final": 144.0,
+    "cout_ressources": 2500000.0,
+    "valeur_runes": 2500000.0,
+    "nb_objets": 10,
+    "profit_net": 0.0,
+    "timestamp": "2025-09-02T22:34:27.255410",
+    "temps_session": 6.280413281917572,
+    "rentabilite_horaire": 0.0
+  },
+  {
+    "coeff_initial": 162.0,
+    "coeff_final": 145.0,
+    "cout_ressources": 182.0,
+    "valeur_runes": 5902781.0,
+    "nb_objets": 10,
+    "profit_net": 5902599.0,
+    "timestamp": "2025-09-02T22:39:37.559103",
+    "temps_session": 2.942191708087921,
+    "rentabilite_horaire": 120371469.6858281
+  },
+  {
+    "coeff_initial": 83.0,
+    "coeff_final": 69.0,
+    "cout_ressources": 3000000.0,
+    "valeur_runes": 5233788.0,
+    "nb_objets": 30,
+    "profit_net": 2233788.0,
+    "timestamp": "2025-09-03T10:50:22.515917",
+    "temps_session": 3.106534683704376,
+    "rentabilite_horaire": 43143661.23225756
+  },
+  {
+    "coeff_initial": 69.0,
+    "coeff_final": 60.0,
+    "cout_ressources": 3700000.0,
+    "valeur_runes": 4515000.0,
+    "nb_objets": 30,
+    "profit_net": 815000.0,
+    "timestamp": "2025-09-03T10:53:21.511726",
+    "temps_session": 6.147018567721049,
+    "rentabilite_horaire": 7955076.019581511
+  },
+  {
+    "coeff_initial": 283.0,
+    "coeff_final": 231.0,
+    "cout_ressources": 4180000.0,
+    "valeur_runes": 5260878.0,
+    "nb_objets": 10,
+    "profit_net": 1080878.0,
+    "timestamp": "2025-09-03T11:01:34.948321",
+    "temps_session": 2.4683921138445535,
+    "rentabilite_horaire": 26273248.742069222
+  },
+  {
+    "coeff_initial": 281.0,
+    "coeff_final": 211.0,
+    "cout_ressources": 8235000.0,
+    "valeur_runes": 10670560.0,
+    "nb_objets": 15,
+    "profit_net": 2435560.0,
+    "timestamp": "2025-09-03T11:14:11.907824",
+    "temps_session": 4.0150805870691935,
+    "rentabilite_horaire": 36396181.05565103
+  },
+  {
+    "coeff_initial": 150.0,
+    "coeff_final": 134.0,
+    "cout_ressources": 2250000.0,
+    "valeur_runes": 2591000.0,
+    "nb_objets": 10,
+    "profit_net": 341000.0,
+    "timestamp": "2025-09-03T11:26:34.727367",
+    "temps_session": 2.5126396218935647,
+    "rentabilite_horaire": 8142831.077614315
+  },
+  {
+    "coeff_initial": 112.0,
+    "coeff_final": 95.0,
+    "cout_ressources": 3860000.0,
+    "valeur_runes": 4742556.0,
+    "nb_objets": 20,
+    "profit_net": 882556.0,
+    "timestamp": "2025-09-03T11:34:09.929608",
+    "temps_session": 4.153317749500275,
+    "rentabilite_horaire": 12749652.974750444
+  },
+  {
+    "coeff_initial": 42.0,
+    "coeff_final": 36.0,
+    "cout_ressources": 4300000.0,
+    "valeur_runes": 5720640.0,
+    "nb_objets": 50,
+    "profit_net": 1420640.0,
+    "timestamp": "2025-09-10T10:27:32.560516",
+    "temps_session": 8.702457733949025,
+    "rentabilite_horaire": 9794750.242506525
+  }
+]

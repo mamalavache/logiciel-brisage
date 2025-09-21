@@ -1,0 +1,14 @@
+[
+  {
+    "timestamp": "2024-01-26 Test",
+    "item_name": "Test Zone 65-70%",
+    "rune_focus": "test",
+    "coeff_depart": 68.0,
+    "taux_final_reel": 38.0,
+    "nb_objets_finaux": 30,
+    "valeur_depart": 150000,
+    "cout_craft": 110000,
+    "decroissance_points_par_item": 1.0,
+    "metier": "Test"
+  }
+]

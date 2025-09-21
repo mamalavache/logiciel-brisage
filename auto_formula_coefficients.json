@@ -1,0 +1,2402 @@
+{
+  "zone_0_5": {
+    "progression": 0.05
+  },
+  "zone_5_10": {
+    "progression": 0.05
+  },
+  "zone_10_15": {
+    "progression": 0.05
+  },
+  "zone_15_20": {
+    "progression": 0.05
+  },
+  "zone_20_25": {
+    "progression": 0.05
+  },
+  "zone_25_30": {
+    "progression": 0.05
+  },
+  "zone_30_35": {
+    "progression": 0.05
+  },
+  "zone_35_40": {
+    "progression": 0.2495
+  },
+  "zone_40_45": {
+    "progression": 0.2495
+  },
+  "zone_45_50": {
+    "progression": 0.2495
+  },
+  "zone_50_55": {
+    "progression": 0.28900000000000003
+  },
+  "zone_55_60": {
+    "progression": 0.28900000000000003
+  },
+  "zone_60_65": {
+    "progression": 0.48649999999999993
+  },
+  "zone_65_70": {
+    "progression": 0.7867
+  },
+  "zone_70_75": {
+    "progression": 0.35
+  },
+  "zone_75_80": {
+    "progression": 0.1
+  },
+  "zone_80_85": {
+    "progression": 0.132
+  },
+  "zone_85_90": {
+    "progression": 0.16396
+  },
+  "zone_90_95": {
+    "progression": 0.16396
+  },
+  "zone_95_100": {
+    "progression": 0.18708400000000003
+  },
+  "zone_100_105": {
+    "progression": 0.4062794666666666
+  },
+  "zone_105_110": {
+    "progression": 0.3898399999999999
+  },
+  "zone_110_115": {
+    "progression": 0.31
+  },
+  "zone_115_120": {
+    "progression": 0.3
+  },
+  "zone_120_125": {
+    "progression": 0.3
+  },
+  "zone_125_130": {
+    "progression": 0.3
+  },
+  "zone_130_135": {
+    "progression": 0.3
+  },
+  "zone_135_140": {
+    "progression": 0.3
+  },
+  "zone_140_145": {
+    "progression": 0.3
+  },
+  "zone_145_150": {
+    "progression": 0.3
+  },
+  "zone_150_155": {
+    "progression": 0.3
+  },
+  "zone_155_160": {
+    "progression": 0.3
+  },
+  "zone_160_165": {
+    "progression": 0.3
+  },
+  "zone_165_170": {
+    "progression": 0.3
+  },
+  "zone_170_175": {
+    "progression": 0.3
+  },
+  "zone_175_180": {
+    "progression": 0.3
+  },
+  "zone_180_185": {
+    "progression": 0.3
+  },
+  "zone_185_190": {
+    "progression": 0.3
+  },
+  "zone_190_195": {
+    "progression": 0.3
+  },
+  "zone_195_200": {
+    "progression": 0.3
+  },
+  "zone_200_205": {
+    "progression": 0.6
+  },
+  "zone_205_210": {
+    "progression": 0.6
+  },
+  "zone_210_215": {
+    "progression": 0.6
+  },
+  "zone_215_220": {
+    "progression": 0.844
+  },
+  "zone_220_225": {
+    "progression": 0.844
+  },
+  "zone_225_230": {
+    "progression": 0.844
+  },
+  "zone_230_235": {
+    "progression": 0.844
+  },
+  "zone_235_240": {
+    "progression": 0.844
+  },
+  "zone_240_245": {
+    "progression": 0.844
+  },
+  "zone_245_250": {
+    "progression": 0.844
+  },
+  "zone_250_255": {
+    "progression": 0.844
+  },
+  "zone_255_260": {
+    "progression": 0.844
+  },
+  "zone_260_265": {
+    "progression": 0.844
+  },
+  "zone_265_270": {
+    "progression": 0.844
+  },
+  "zone_270_275": {
+    "progression": 0.844
+  },
+  "zone_275_280": {
+    "progression": 1.0508000000000002
+  },
+  "zone_280_285": {
+    "progression": 1.6085333333333336
+  },
+  "zone_285_290": {
+    "progression": 0.8200000000000001
+  },
+  "zone_290_295": {
+    "progression": 0.6
+  },
+  "zone_295_300": {
+    "progression": 0.6
+  },
+  "zone_300_305": {
+    "progression": 0.6
+  },
+  "zone_305_310": {
+    "progression": 0.6
+  },
+  "zone_310_315": {
+    "progression": 0.6
+  },
+  "zone_315_320": {
+    "progression": 0.6
+  },
+  "zone_320_325": {
+    "progression": 0.6
+  },
+  "zone_325_330": {
+    "progression": 0.6
+  },
+  "zone_330_335": {
+    "progression": 0.6
+  },
+  "zone_335_340": {
+    "progression": 0.6
+  },
+  "zone_340_345": {
+    "progression": 0.6
+  },
+  "zone_345_350": {
+    "progression": 0.6
+  },
+  "zone_350_355": {
+    "progression": 0.6
+  },
+  "zone_355_360": {
+    "progression": 0.6
+  },
+  "zone_360_365": {
+    "progression": 0.6
+  },
+  "zone_365_370": {
+    "progression": 0.6
+  },
+  "zone_370_375": {
+    "progression": 0.6
+  },
+  "zone_375_380": {
+    "progression": 0.6
+  },
+  "zone_380_385": {
+    "progression": 0.6
+  },
+  "zone_385_390": {
+    "progression": 0.6
+  },
+  "zone_390_395": {
+    "progression": 0.6
+  },
+  "zone_395_400": {
+    "progression": 0.6
+  },
+  "zone_400_405": {
+    "progression": 1.2
+  },
+  "zone_405_410": {
+    "progression": 1.2
+  },
+  "zone_410_415": {
+    "progression": 1.2
+  },
+  "zone_415_420": {
+    "progression": 1.2
+  },
+  "zone_420_425": {
+    "progression": 1.2
+  },
+  "zone_425_430": {
+    "progression": 1.2
+  },
+  "zone_430_435": {
+    "progression": 1.2
+  },
+  "zone_435_440": {
+    "progression": 1.2
+  },
+  "zone_440_445": {
+    "progression": 1.2
+  },
+  "zone_445_450": {
+    "progression": 1.2
+  },
+  "zone_450_455": {
+    "progression": 1.2
+  },
+  "zone_455_460": {
+    "progression": 1.2
+  },
+  "zone_460_465": {
+    "progression": 1.2
+  },
+  "zone_465_470": {
+    "progression": 1.2
+  },
+  "zone_470_475": {
+    "progression": 1.2
+  },
+  "zone_475_480": {
+    "progression": 1.2
+  },
+  "zone_480_485": {
+    "progression": 1.2
+  },
+  "zone_485_490": {
+    "progression": 1.2
+  },
+  "zone_490_495": {
+    "progression": 1.2
+  },
+  "zone_495_500": {
+    "progression": 1.2
+  },
+  "zone_500_505": {
+    "progression": 1.2
+  },
+  "zone_505_510": {
+    "progression": 1.2
+  },
+  "zone_510_515": {
+    "progression": 1.2
+  },
+  "zone_515_520": {
+    "progression": 1.2
+  },
+  "zone_520_525": {
+    "progression": 1.2
+  },
+  "zone_525_530": {
+    "progression": 1.2
+  },
+  "zone_530_535": {
+    "progression": 1.2
+  },
+  "zone_535_540": {
+    "progression": 1.2
+  },
+  "zone_540_545": {
+    "progression": 1.2
+  },
+  "zone_545_550": {
+    "progression": 1.2
+  },
+  "zone_550_555": {
+    "progression": 1.2
+  },
+  "zone_555_560": {
+    "progression": 1.2
+  },
+  "zone_560_565": {
+    "progression": 1.2
+  },
+  "zone_565_570": {
+    "progression": 1.2
+  },
+  "zone_570_575": {
+    "progression": 1.2
+  },
+  "zone_575_580": {
+    "progression": 1.2
+  },
+  "zone_580_585": {
+    "progression": 1.2
+  },
+  "zone_585_590": {
+    "progression": 1.2
+  },
+  "zone_590_595": {
+    "progression": 1.2
+  },
+  "zone_595_600": {
+    "progression": 1.2
+  },
+  "zone_600_605": {
+    "progression": 1.2
+  },
+  "zone_605_610": {
+    "progression": 1.2
+  },
+  "zone_610_615": {
+    "progression": 1.2
+  },
+  "zone_615_620": {
+    "progression": 1.2
+  },
+  "zone_620_625": {
+    "progression": 1.2
+  },
+  "zone_625_630": {
+    "progression": 1.2
+  },
+  "zone_630_635": {
+    "progression": 1.2
+  },
+  "zone_635_640": {
+    "progression": 1.2
+  },
+  "zone_640_645": {
+    "progression": 1.2
+  },
+  "zone_645_650": {
+    "progression": 1.2
+  },
+  "zone_650_655": {
+    "progression": 1.2
+  },
+  "zone_655_660": {
+    "progression": 1.2
+  },
+  "zone_660_665": {
+    "progression": 1.2
+  },
+  "zone_665_670": {
+    "progression": 1.2
+  },
+  "zone_670_675": {
+    "progression": 1.2
+  },
+  "zone_675_680": {
+    "progression": 1.2
+  },
+  "zone_680_685": {
+    "progression": 1.2
+  },
+  "zone_685_690": {
+    "progression": 1.2
+  },
+  "zone_690_695": {
+    "progression": 1.2
+  },
+  "zone_695_700": {
+    "progression": 1.2
+  },
+  "zone_700_705": {
+    "progression": 1.2
+  },
+  "zone_705_710": {
+    "progression": 1.2
+  },
+  "zone_710_715": {
+    "progression": 1.2
+  },
+  "zone_715_720": {
+    "progression": 1.2
+  },
+  "zone_720_725": {
+    "progression": 1.2
+  },
+  "zone_725_730": {
+    "progression": 1.2
+  },
+  "zone_730_735": {
+    "progression": 1.2
+  },
+  "zone_735_740": {
+    "progression": 1.2
+  },
+  "zone_740_745": {
+    "progression": 1.2
+  },
+  "zone_745_750": {
+    "progression": 1.2
+  },
+  "zone_750_755": {
+    "progression": 1.2
+  },
+  "zone_755_760": {
+    "progression": 1.2
+  },
+  "zone_760_765": {
+    "progression": 1.2
+  },
+  "zone_765_770": {
+    "progression": 1.2
+  },
+  "zone_770_775": {
+    "progression": 1.2
+  },
+  "zone_775_780": {
+    "progression": 1.2
+  },
+  "zone_780_785": {
+    "progression": 1.2
+  },
+  "zone_785_790": {
+    "progression": 1.2
+  },
+  "zone_790_795": {
+    "progression": 1.2
+  },
+  "zone_795_800": {
+    "progression": 1.2
+  },
+  "zone_800_805": {
+    "progression": 2.5
+  },
+  "zone_805_810": {
+    "progression": 2.5
+  },
+  "zone_810_815": {
+    "progression": 2.5
+  },
+  "zone_815_820": {
+    "progression": 2.5
+  },
+  "zone_820_825": {
+    "progression": 2.5
+  },
+  "zone_825_830": {
+    "progression": 2.5
+  },
+  "zone_830_835": {
+    "progression": 2.5
+  },
+  "zone_835_840": {
+    "progression": 2.5
+  },
+  "zone_840_845": {
+    "progression": 2.5
+  },
+  "zone_845_850": {
+    "progression": 2.5
+  },
+  "zone_850_855": {
+    "progression": 2.5
+  },
+  "zone_855_860": {
+    "progression": 2.5
+  },
+  "zone_860_865": {
+    "progression": 2.5
+  },
+  "zone_865_870": {
+    "progression": 2.5
+  },
+  "zone_870_875": {
+    "progression": 2.5
+  },
+  "zone_875_880": {
+    "progression": 2.5
+  },
+  "zone_880_885": {
+    "progression": 2.5
+  },
+  "zone_885_890": {
+    "progression": 2.5
+  },
+  "zone_890_895": {
+    "progression": 2.5
+  },
+  "zone_895_900": {
+    "progression": 2.5
+  },
+  "zone_900_905": {
+    "progression": 2.5
+  },
+  "zone_905_910": {
+    "progression": 2.5
+  },
+  "zone_910_915": {
+    "progression": 2.5
+  },
+  "zone_915_920": {
+    "progression": 2.5
+  },
+  "zone_920_925": {
+    "progression": 2.5
+  },
+  "zone_925_930": {
+    "progression": 2.5
+  },
+  "zone_930_935": {
+    "progression": 2.5
+  },
+  "zone_935_940": {
+    "progression": 2.5
+  },
+  "zone_940_945": {
+    "progression": 2.5
+  },
+  "zone_945_950": {
+    "progression": 2.5
+  },
+  "zone_950_955": {
+    "progression": 2.5
+  },
+  "zone_955_960": {
+    "progression": 2.5
+  },
+  "zone_960_965": {
+    "progression": 2.5
+  },
+  "zone_965_970": {
+    "progression": 2.5
+  },
+  "zone_970_975": {
+    "progression": 2.5
+  },
+  "zone_975_980": {
+    "progression": 2.5
+  },
+  "zone_980_985": {
+    "progression": 2.5
+  },
+  "zone_985_990": {
+    "progression": 2.5
+  },
+  "zone_990_995": {
+    "progression": 2.5
+  },
+  "zone_995_1000": {
+    "progression": 2.5
+  },
+  "zone_1000_1005": {
+    "progression": 2.5
+  },
+  "zone_1005_1010": {
+    "progression": 2.5
+  },
+  "zone_1010_1015": {
+    "progression": 2.5
+  },
+  "zone_1015_1020": {
+    "progression": 2.5
+  },
+  "zone_1020_1025": {
+    "progression": 2.5
+  },
+  "zone_1025_1030": {
+    "progression": 2.5
+  },
+  "zone_1030_1035": {
+    "progression": 2.5
+  },
+  "zone_1035_1040": {
+    "progression": 2.5
+  },
+  "zone_1040_1045": {
+    "progression": 2.5
+  },
+  "zone_1045_1050": {
+    "progression": 2.5
+  },
+  "zone_1050_1055": {
+    "progression": 2.5
+  },
+  "zone_1055_1060": {
+    "progression": 2.5
+  },
+  "zone_1060_1065": {
+    "progression": 2.5
+  },
+  "zone_1065_1070": {
+    "progression": 2.5
+  },
+  "zone_1070_1075": {
+    "progression": 2.5
+  },
+  "zone_1075_1080": {
+    "progression": 2.5
+  },
+  "zone_1080_1085": {
+    "progression": 2.5
+  },
+  "zone_1085_1090": {
+    "progression": 2.5
+  },
+  "zone_1090_1095": {
+    "progression": 2.5
+  },
+  "zone_1095_1100": {
+    "progression": 2.5
+  },
+  "zone_1100_1105": {
+    "progression": 2.5
+  },
+  "zone_1105_1110": {
+    "progression": 2.5
+  },
+  "zone_1110_1115": {
+    "progression": 2.5
+  },
+  "zone_1115_1120": {
+    "progression": 2.5
+  },
+  "zone_1120_1125": {
+    "progression": 2.5
+  },
+  "zone_1125_1130": {
+    "progression": 2.5
+  },
+  "zone_1130_1135": {
+    "progression": 2.5
+  },
+  "zone_1135_1140": {
+    "progression": 2.5
+  },
+  "zone_1140_1145": {
+    "progression": 2.5
+  },
+  "zone_1145_1150": {
+    "progression": 2.5
+  },
+  "zone_1150_1155": {
+    "progression": 2.5
+  },
+  "zone_1155_1160": {
+    "progression": 2.5
+  },
+  "zone_1160_1165": {
+    "progression": 2.5
+  },
+  "zone_1165_1170": {
+    "progression": 2.5
+  },
+  "zone_1170_1175": {
+    "progression": 2.5
+  },
+  "zone_1175_1180": {
+    "progression": 2.5
+  },
+  "zone_1180_1185": {
+    "progression": 2.5
+  },
+  "zone_1185_1190": {
+    "progression": 2.5
+  },
+  "zone_1190_1195": {
+    "progression": 2.5
+  },
+  "zone_1195_1200": {
+    "progression": 2.5
+  },
+  "zone_1200_1205": {
+    "progression": 2.5
+  },
+  "zone_1205_1210": {
+    "progression": 2.5
+  },
+  "zone_1210_1215": {
+    "progression": 2.5
+  },
+  "zone_1215_1220": {
+    "progression": 2.5
+  },
+  "zone_1220_1225": {
+    "progression": 2.5
+  },
+  "zone_1225_1230": {
+    "progression": 2.5
+  },
+  "zone_1230_1235": {
+    "progression": 2.5
+  },
+  "zone_1235_1240": {
+    "progression": 2.5
+  },
+  "zone_1240_1245": {
+    "progression": 2.5
+  },
+  "zone_1245_1250": {
+    "progression": 2.5
+  },
+  "zone_1250_1255": {
+    "progression": 2.5
+  },
+  "zone_1255_1260": {
+    "progression": 2.5
+  },
+  "zone_1260_1265": {
+    "progression": 2.5
+  },
+  "zone_1265_1270": {
+    "progression": 2.5
+  },
+  "zone_1270_1275": {
+    "progression": 2.5
+  },
+  "zone_1275_1280": {
+    "progression": 2.5
+  },
+  "zone_1280_1285": {
+    "progression": 2.5
+  },
+  "zone_1285_1290": {
+    "progression": 2.5
+  },
+  "zone_1290_1295": {
+    "progression": 2.5
+  },
+  "zone_1295_1300": {
+    "progression": 2.5
+  },
+  "zone_1300_1305": {
+    "progression": 2.5
+  },
+  "zone_1305_1310": {
+    "progression": 2.5
+  },
+  "zone_1310_1315": {
+    "progression": 2.5
+  },
+  "zone_1315_1320": {
+    "progression": 2.5
+  },
+  "zone_1320_1325": {
+    "progression": 2.5
+  },
+  "zone_1325_1330": {
+    "progression": 2.5
+  },
+  "zone_1330_1335": {
+    "progression": 2.5
+  },
+  "zone_1335_1340": {
+    "progression": 2.5
+  },
+  "zone_1340_1345": {
+    "progression": 2.5
+  },
+  "zone_1345_1350": {
+    "progression": 2.5
+  },
+  "zone_1350_1355": {
+    "progression": 2.5
+  },
+  "zone_1355_1360": {
+    "progression": 2.5
+  },
+  "zone_1360_1365": {
+    "progression": 2.5
+  },
+  "zone_1365_1370": {
+    "progression": 2.5
+  },
+  "zone_1370_1375": {
+    "progression": 2.5
+  },
+  "zone_1375_1380": {
+    "progression": 2.5
+  },
+  "zone_1380_1385": {
+    "progression": 2.5
+  },
+  "zone_1385_1390": {
+    "progression": 2.5
+  },
+  "zone_1390_1395": {
+    "progression": 2.5
+  },
+  "zone_1395_1400": {
+    "progression": 2.5
+  },
+  "zone_1400_1405": {
+    "progression": 2.5
+  },
+  "zone_1405_1410": {
+    "progression": 2.5
+  },
+  "zone_1410_1415": {
+    "progression": 2.5
+  },
+  "zone_1415_1420": {
+    "progression": 2.5
+  },
+  "zone_1420_1425": {
+    "progression": 2.5
+  },
+  "zone_1425_1430": {
+    "progression": 2.5
+  },
+  "zone_1430_1435": {
+    "progression": 2.5
+  },
+  "zone_1435_1440": {
+    "progression": 2.5
+  },
+  "zone_1440_1445": {
+    "progression": 2.5
+  },
+  "zone_1445_1450": {
+    "progression": 2.5
+  },
+  "zone_1450_1455": {
+    "progression": 2.5
+  },
+  "zone_1455_1460": {
+    "progression": 2.5
+  },
+  "zone_1460_1465": {
+    "progression": 2.5
+  },
+  "zone_1465_1470": {
+    "progression": 2.5
+  },
+  "zone_1470_1475": {
+    "progression": 2.5
+  },
+  "zone_1475_1480": {
+    "progression": 2.5
+  },
+  "zone_1480_1485": {
+    "progression": 2.5
+  },
+  "zone_1485_1490": {
+    "progression": 2.5
+  },
+  "zone_1490_1495": {
+    "progression": 2.5
+  },
+  "zone_1495_1500": {
+    "progression": 2.5
+  },
+  "zone_1500_1505": {
+    "progression": 5.0
+  },
+  "zone_1505_1510": {
+    "progression": 5.0
+  },
+  "zone_1510_1515": {
+    "progression": 5.0
+  },
+  "zone_1515_1520": {
+    "progression": 5.0
+  },
+  "zone_1520_1525": {
+    "progression": 5.0
+  },
+  "zone_1525_1530": {
+    "progression": 5.0
+  },
+  "zone_1530_1535": {
+    "progression": 5.0
+  },
+  "zone_1535_1540": {
+    "progression": 5.0
+  },
+  "zone_1540_1545": {
+    "progression": 5.0
+  },
+  "zone_1545_1550": {
+    "progression": 5.0
+  },
+  "zone_1550_1555": {
+    "progression": 5.0
+  },
+  "zone_1555_1560": {
+    "progression": 5.0
+  },
+  "zone_1560_1565": {
+    "progression": 5.0
+  },
+  "zone_1565_1570": {
+    "progression": 5.0
+  },
+  "zone_1570_1575": {
+    "progression": 5.0
+  },
+  "zone_1575_1580": {
+    "progression": 5.0
+  },
+  "zone_1580_1585": {
+    "progression": 5.0
+  },
+  "zone_1585_1590": {
+    "progression": 5.0
+  },
+  "zone_1590_1595": {
+    "progression": 5.0
+  },
+  "zone_1595_1600": {
+    "progression": 5.0
+  },
+  "zone_1600_1605": {
+    "progression": 5.0
+  },
+  "zone_1605_1610": {
+    "progression": 5.0
+  },
+  "zone_1610_1615": {
+    "progression": 5.0
+  },
+  "zone_1615_1620": {
+    "progression": 5.0
+  },
+  "zone_1620_1625": {
+    "progression": 5.0
+  },
+  "zone_1625_1630": {
+    "progression": 5.0
+  },
+  "zone_1630_1635": {
+    "progression": 5.0
+  },
+  "zone_1635_1640": {
+    "progression": 5.0
+  },
+  "zone_1640_1645": {
+    "progression": 5.0
+  },
+  "zone_1645_1650": {
+    "progression": 5.0
+  },
+  "zone_1650_1655": {
+    "progression": 5.0
+  },
+  "zone_1655_1660": {
+    "progression": 5.0
+  },
+  "zone_1660_1665": {
+    "progression": 5.0
+  },
+  "zone_1665_1670": {
+    "progression": 5.0
+  },
+  "zone_1670_1675": {
+    "progression": 5.0
+  },
+  "zone_1675_1680": {
+    "progression": 5.0
+  },
+  "zone_1680_1685": {
+    "progression": 5.0
+  },
+  "zone_1685_1690": {
+    "progression": 5.0
+  },
+  "zone_1690_1695": {
+    "progression": 5.0
+  },
+  "zone_1695_1700": {
+    "progression": 5.0
+  },
+  "zone_1700_1705": {
+    "progression": 5.0
+  },
+  "zone_1705_1710": {
+    "progression": 5.0
+  },
+  "zone_1710_1715": {
+    "progression": 5.0
+  },
+  "zone_1715_1720": {
+    "progression": 5.0
+  },
+  "zone_1720_1725": {
+    "progression": 5.0
+  },
+  "zone_1725_1730": {
+    "progression": 5.0
+  },
+  "zone_1730_1735": {
+    "progression": 5.0
+  },
+  "zone_1735_1740": {
+    "progression": 5.0
+  },
+  "zone_1740_1745": {
+    "progression": 5.0
+  },
+  "zone_1745_1750": {
+    "progression": 5.0
+  },
+  "zone_1750_1755": {
+    "progression": 5.0
+  },
+  "zone_1755_1760": {
+    "progression": 5.0
+  },
+  "zone_1760_1765": {
+    "progression": 5.0
+  },
+  "zone_1765_1770": {
+    "progression": 5.0
+  },
+  "zone_1770_1775": {
+    "progression": 5.0
+  },
+  "zone_1775_1780": {
+    "progression": 5.0
+  },
+  "zone_1780_1785": {
+    "progression": 5.0
+  },
+  "zone_1785_1790": {
+    "progression": 5.0
+  },
+  "zone_1790_1795": {
+    "progression": 5.0
+  },
+  "zone_1795_1800": {
+    "progression": 5.0
+  },
+  "zone_1800_1805": {
+    "progression": 5.0
+  },
+  "zone_1805_1810": {
+    "progression": 5.0
+  },
+  "zone_1810_1815": {
+    "progression": 5.0
+  },
+  "zone_1815_1820": {
+    "progression": 5.0
+  },
+  "zone_1820_1825": {
+    "progression": 5.0
+  },
+  "zone_1825_1830": {
+    "progression": 5.0
+  },
+  "zone_1830_1835": {
+    "progression": 5.0
+  },
+  "zone_1835_1840": {
+    "progression": 5.0
+  },
+  "zone_1840_1845": {
+    "progression": 5.0
+  },
+  "zone_1845_1850": {
+    "progression": 5.0
+  },
+  "zone_1850_1855": {
+    "progression": 5.0
+  },
+  "zone_1855_1860": {
+    "progression": 5.0
+  },
+  "zone_1860_1865": {
+    "progression": 5.0
+  },
+  "zone_1865_1870": {
+    "progression": 5.0
+  },
+  "zone_1870_1875": {
+    "progression": 5.0
+  },
+  "zone_1875_1880": {
+    "progression": 5.0
+  },
+  "zone_1880_1885": {
+    "progression": 5.0
+  },
+  "zone_1885_1890": {
+    "progression": 5.0
+  },
+  "zone_1890_1895": {
+    "progression": 5.0
+  },
+  "zone_1895_1900": {
+    "progression": 5.0
+  },
+  "zone_1900_1905": {
+    "progression": 5.0
+  },
+  "zone_1905_1910": {
+    "progression": 5.0
+  },
+  "zone_1910_1915": {
+    "progression": 5.0
+  },
+  "zone_1915_1920": {
+    "progression": 5.0
+  },
+  "zone_1920_1925": {
+    "progression": 5.0
+  },
+  "zone_1925_1930": {
+    "progression": 5.0
+  },
+  "zone_1930_1935": {
+    "progression": 5.0
+  },
+  "zone_1935_1940": {
+    "progression": 5.0
+  },
+  "zone_1940_1945": {
+    "progression": 5.0
+  },
+  "zone_1945_1950": {
+    "progression": 5.0
+  },
+  "zone_1950_1955": {
+    "progression": 5.0
+  },
+  "zone_1955_1960": {
+    "progression": 5.0
+  },
+  "zone_1960_1965": {
+    "progression": 5.0
+  },
+  "zone_1965_1970": {
+    "progression": 5.0
+  },
+  "zone_1970_1975": {
+    "progression": 5.0
+  },
+  "zone_1975_1980": {
+    "progression": 5.0
+  },
+  "zone_1980_1985": {
+    "progression": 5.0
+  },
+  "zone_1985_1990": {
+    "progression": 5.0
+  },
+  "zone_1990_1995": {
+    "progression": 5.0
+  },
+  "zone_1995_2000": {
+    "progression": 5.0
+  },
+  "zone_2000_2005": {
+    "progression": 5.0
+  },
+  "zone_2005_2010": {
+    "progression": 5.0
+  },
+  "zone_2010_2015": {
+    "progression": 5.0
+  },
+  "zone_2015_2020": {
+    "progression": 5.0
+  },
+  "zone_2020_2025": {
+    "progression": 5.0
+  },
+  "zone_2025_2030": {
+    "progression": 5.0
+  },
+  "zone_2030_2035": {
+    "progression": 5.0
+  },
+  "zone_2035_2040": {
+    "progression": 5.0
+  },
+  "zone_2040_2045": {
+    "progression": 5.0
+  },
+  "zone_2045_2050": {
+    "progression": 5.0
+  },
+  "zone_2050_2055": {
+    "progression": 5.0
+  },
+  "zone_2055_2060": {
+    "progression": 5.0
+  },
+  "zone_2060_2065": {
+    "progression": 5.0
+  },
+  "zone_2065_2070": {
+    "progression": 5.0
+  },
+  "zone_2070_2075": {
+    "progression": 5.0
+  },
+  "zone_2075_2080": {
+    "progression": 5.0
+  },
+  "zone_2080_2085": {
+    "progression": 5.0
+  },
+  "zone_2085_2090": {
+    "progression": 5.0
+  },
+  "zone_2090_2095": {
+    "progression": 5.0
+  },
+  "zone_2095_2100": {
+    "progression": 5.0
+  },
+  "zone_2100_2105": {
+    "progression": 5.0
+  },
+  "zone_2105_2110": {
+    "progression": 5.0
+  },
+  "zone_2110_2115": {
+    "progression": 5.0
+  },
+  "zone_2115_2120": {
+    "progression": 5.0
+  },
+  "zone_2120_2125": {
+    "progression": 5.0
+  },
+  "zone_2125_2130": {
+    "progression": 5.0
+  },
+  "zone_2130_2135": {
+    "progression": 5.0
+  },
+  "zone_2135_2140": {
+    "progression": 5.0
+  },
+  "zone_2140_2145": {
+    "progression": 5.0
+  },
+  "zone_2145_2150": {
+    "progression": 5.0
+  },
+  "zone_2150_2155": {
+    "progression": 5.0
+  },
+  "zone_2155_2160": {
+    "progression": 5.0
+  },
+  "zone_2160_2165": {
+    "progression": 5.0
+  },
+  "zone_2165_2170": {
+    "progression": 5.0
+  },
+  "zone_2170_2175": {
+    "progression": 5.0
+  },
+  "zone_2175_2180": {
+    "progression": 5.0
+  },
+  "zone_2180_2185": {
+    "progression": 5.0
+  },
+  "zone_2185_2190": {
+    "progression": 5.0
+  },
+  "zone_2190_2195": {
+    "progression": 5.0
+  },
+  "zone_2195_2200": {
+    "progression": 5.0
+  },
+  "zone_2200_2205": {
+    "progression": 5.0
+  },
+  "zone_2205_2210": {
+    "progression": 5.0
+  },
+  "zone_2210_2215": {
+    "progression": 5.0
+  },
+  "zone_2215_2220": {
+    "progression": 5.0
+  },
+  "zone_2220_2225": {
+    "progression": 5.0
+  },
+  "zone_2225_2230": {
+    "progression": 5.0
+  },
+  "zone_2230_2235": {
+    "progression": 5.0
+  },
+  "zone_2235_2240": {
+    "progression": 5.0
+  },
+  "zone_2240_2245": {
+    "progression": 5.0
+  },
+  "zone_2245_2250": {
+    "progression": 5.0
+  },
+  "zone_2250_2255": {
+    "progression": 5.0
+  },
+  "zone_2255_2260": {
+    "progression": 5.0
+  },
+  "zone_2260_2265": {
+    "progression": 5.0
+  },
+  "zone_2265_2270": {
+    "progression": 5.0
+  },
+  "zone_2270_2275": {
+    "progression": 5.0
+  },
+  "zone_2275_2280": {
+    "progression": 5.0
+  },
+  "zone_2280_2285": {
+    "progression": 5.0
+  },
+  "zone_2285_2290": {
+    "progression": 5.0
+  },
+  "zone_2290_2295": {
+    "progression": 5.0
+  },
+  "zone_2295_2300": {
+    "progression": 5.0
+  },
+  "zone_2300_2305": {
+    "progression": 5.0
+  },
+  "zone_2305_2310": {
+    "progression": 5.0
+  },
+  "zone_2310_2315": {
+    "progression": 5.0
+  },
+  "zone_2315_2320": {
+    "progression": 5.0
+  },
+  "zone_2320_2325": {
+    "progression": 5.0
+  },
+  "zone_2325_2330": {
+    "progression": 5.0
+  },
+  "zone_2330_2335": {
+    "progression": 5.0
+  },
+  "zone_2335_2340": {
+    "progression": 5.0
+  },
+  "zone_2340_2345": {
+    "progression": 5.0
+  },
+  "zone_2345_2350": {
+    "progression": 5.0
+  },
+  "zone_2350_2355": {
+    "progression": 5.0
+  },
+  "zone_2355_2360": {
+    "progression": 5.0
+  },
+  "zone_2360_2365": {
+    "progression": 5.0
+  },
+  "zone_2365_2370": {
+    "progression": 5.0
+  },
+  "zone_2370_2375": {
+    "progression": 5.0
+  },
+  "zone_2375_2380": {
+    "progression": 5.0
+  },
+  "zone_2380_2385": {
+    "progression": 5.0
+  },
+  "zone_2385_2390": {
+    "progression": 5.0
+  },
+  "zone_2390_2395": {
+    "progression": 5.0
+  },
+  "zone_2395_2400": {
+    "progression": 5.0
+  },
+  "zone_2400_2405": {
+    "progression": 5.0
+  },
+  "zone_2405_2410": {
+    "progression": 5.0
+  },
+  "zone_2410_2415": {
+    "progression": 5.0
+  },
+  "zone_2415_2420": {
+    "progression": 5.0
+  },
+  "zone_2420_2425": {
+    "progression": 5.0
+  },
+  "zone_2425_2430": {
+    "progression": 5.0
+  },
+  "zone_2430_2435": {
+    "progression": 5.0
+  },
+  "zone_2435_2440": {
+    "progression": 5.0
+  },
+  "zone_2440_2445": {
+    "progression": 5.0
+  },
+  "zone_2445_2450": {
+    "progression": 5.0
+  },
+  "zone_2450_2455": {
+    "progression": 5.0
+  },
+  "zone_2455_2460": {
+    "progression": 5.0
+  },
+  "zone_2460_2465": {
+    "progression": 5.0
+  },
+  "zone_2465_2470": {
+    "progression": 5.0
+  },
+  "zone_2470_2475": {
+    "progression": 5.0
+  },
+  "zone_2475_2480": {
+    "progression": 5.0
+  },
+  "zone_2480_2485": {
+    "progression": 5.0
+  },
+  "zone_2485_2490": {
+    "progression": 5.0
+  },
+  "zone_2490_2495": {
+    "progression": 5.0
+  },
+  "zone_2495_2500": {
+    "progression": 5.0
+  },
+  "zone_2500_2505": {
+    "progression": 10.0
+  },
+  "zone_2505_2510": {
+    "progression": 10.0
+  },
+  "zone_2510_2515": {
+    "progression": 10.0
+  },
+  "zone_2515_2520": {
+    "progression": 10.0
+  },
+  "zone_2520_2525": {
+    "progression": 10.0
+  },
+  "zone_2525_2530": {
+    "progression": 10.0
+  },
+  "zone_2530_2535": {
+    "progression": 10.0
+  },
+  "zone_2535_2540": {
+    "progression": 10.0
+  },
+  "zone_2540_2545": {
+    "progression": 10.0
+  },
+  "zone_2545_2550": {
+    "progression": 10.0
+  },
+  "zone_2550_2555": {
+    "progression": 10.0
+  },
+  "zone_2555_2560": {
+    "progression": 10.0
+  },
+  "zone_2560_2565": {
+    "progression": 10.0
+  },
+  "zone_2565_2570": {
+    "progression": 10.0
+  },
+  "zone_2570_2575": {
+    "progression": 10.0
+  },
+  "zone_2575_2580": {
+    "progression": 10.0
+  },
+  "zone_2580_2585": {
+    "progression": 10.0
+  },
+  "zone_2585_2590": {
+    "progression": 10.0
+  },
+  "zone_2590_2595": {
+    "progression": 10.0
+  },
+  "zone_2595_2600": {
+    "progression": 10.0
+  },
+  "zone_2600_2605": {
+    "progression": 10.0
+  },
+  "zone_2605_2610": {
+    "progression": 10.0
+  },
+  "zone_2610_2615": {
+    "progression": 10.0
+  },
+  "zone_2615_2620": {
+    "progression": 10.0
+  },
+  "zone_2620_2625": {
+    "progression": 10.0
+  },
+  "zone_2625_2630": {
+    "progression": 10.0
+  },
+  "zone_2630_2635": {
+    "progression": 10.0
+  },
+  "zone_2635_2640": {
+    "progression": 10.0
+  },
+  "zone_2640_2645": {
+    "progression": 10.0
+  },
+  "zone_2645_2650": {
+    "progression": 10.0
+  },
+  "zone_2650_2655": {
+    "progression": 10.0
+  },
+  "zone_2655_2660": {
+    "progression": 10.0
+  },
+  "zone_2660_2665": {
+    "progression": 10.0
+  },
+  "zone_2665_2670": {
+    "progression": 10.0
+  },
+  "zone_2670_2675": {
+    "progression": 10.0
+  },
+  "zone_2675_2680": {
+    "progression": 10.0
+  },
+  "zone_2680_2685": {
+    "progression": 10.0
+  },
+  "zone_2685_2690": {
+    "progression": 10.0
+  },
+  "zone_2690_2695": {
+    "progression": 10.0
+  },
+  "zone_2695_2700": {
+    "progression": 10.0
+  },
+  "zone_2700_2705": {
+    "progression": 10.0
+  },
+  "zone_2705_2710": {
+    "progression": 10.0
+  },
+  "zone_2710_2715": {
+    "progression": 10.0
+  },
+  "zone_2715_2720": {
+    "progression": 10.0
+  },
+  "zone_2720_2725": {
+    "progression": 10.0
+  },
+  "zone_2725_2730": {
+    "progression": 10.0
+  },
+  "zone_2730_2735": {
+    "progression": 10.0
+  },
+  "zone_2735_2740": {
+    "progression": 10.0
+  },
+  "zone_2740_2745": {
+    "progression": 10.0
+  },
+  "zone_2745_2750": {
+    "progression": 10.0
+  },
+  "zone_2750_2755": {
+    "progression": 10.0
+  },
+  "zone_2755_2760": {
+    "progression": 10.0
+  },
+  "zone_2760_2765": {
+    "progression": 10.0
+  },
+  "zone_2765_2770": {
+    "progression": 10.0
+  },
+  "zone_2770_2775": {
+    "progression": 10.0
+  },
+  "zone_2775_2780": {
+    "progression": 10.0
+  },
+  "zone_2780_2785": {
+    "progression": 10.0
+  },
+  "zone_2785_2790": {
+    "progression": 10.0
+  },
+  "zone_2790_2795": {
+    "progression": 10.0
+  },
+  "zone_2795_2800": {
+    "progression": 10.0
+  },
+  "zone_2800_2805": {
+    "progression": 10.0
+  },
+  "zone_2805_2810": {
+    "progression": 10.0
+  },
+  "zone_2810_2815": {
+    "progression": 10.0
+  },
+  "zone_2815_2820": {
+    "progression": 10.0
+  },
+  "zone_2820_2825": {
+    "progression": 10.0
+  },
+  "zone_2825_2830": {
+    "progression": 10.0
+  },
+  "zone_2830_2835": {
+    "progression": 10.0
+  },
+  "zone_2835_2840": {
+    "progression": 10.0
+  },
+  "zone_2840_2845": {
+    "progression": 10.0
+  },
+  "zone_2845_2850": {
+    "progression": 10.0
+  },
+  "zone_2850_2855": {
+    "progression": 10.0
+  },
+  "zone_2855_2860": {
+    "progression": 10.0
+  },
+  "zone_2860_2865": {
+    "progression": 10.0
+  },
+  "zone_2865_2870": {
+    "progression": 10.0
+  },
+  "zone_2870_2875": {
+    "progression": 10.0
+  },
+  "zone_2875_2880": {
+    "progression": 10.0
+  },
+  "zone_2880_2885": {
+    "progression": 10.0
+  },
+  "zone_2885_2890": {
+    "progression": 10.0
+  },
+  "zone_2890_2895": {
+    "progression": 10.0
+  },
+  "zone_2895_2900": {
+    "progression": 10.0
+  },
+  "zone_2900_2905": {
+    "progression": 10.0
+  },
+  "zone_2905_2910": {
+    "progression": 10.0
+  },
+  "zone_2910_2915": {
+    "progression": 10.0
+  },
+  "zone_2915_2920": {
+    "progression": 10.0
+  },
+  "zone_2920_2925": {
+    "progression": 10.0
+  },
+  "zone_2925_2930": {
+    "progression": 10.0
+  },
+  "zone_2930_2935": {
+    "progression": 10.0
+  },
+  "zone_2935_2940": {
+    "progression": 10.0
+  },
+  "zone_2940_2945": {
+    "progression": 10.0
+  },
+  "zone_2945_2950": {
+    "progression": 10.0
+  },
+  "zone_2950_2955": {
+    "progression": 10.0
+  },
+  "zone_2955_2960": {
+    "progression": 10.0
+  },
+  "zone_2960_2965": {
+    "progression": 10.0
+  },
+  "zone_2965_2970": {
+    "progression": 10.0
+  },
+  "zone_2970_2975": {
+    "progression": 10.0
+  },
+  "zone_2975_2980": {
+    "progression": 10.0
+  },
+  "zone_2980_2985": {
+    "progression": 10.0
+  },
+  "zone_2985_2990": {
+    "progression": 10.0
+  },
+  "zone_2990_2995": {
+    "progression": 10.0
+  },
+  "zone_2995_3000": {
+    "progression": 10.0
+  },
+  "zone_3000_3005": {
+    "progression": 10.0
+  },
+  "zone_3005_3010": {
+    "progression": 10.0
+  },
+  "zone_3010_3015": {
+    "progression": 10.0
+  },
+  "zone_3015_3020": {
+    "progression": 10.0
+  },
+  "zone_3020_3025": {
+    "progression": 10.0
+  },
+  "zone_3025_3030": {
+    "progression": 10.0
+  },
+  "zone_3030_3035": {
+    "progression": 10.0
+  },
+  "zone_3035_3040": {
+    "progression": 10.0
+  },
+  "zone_3040_3045": {
+    "progression": 10.0
+  },
+  "zone_3045_3050": {
+    "progression": 10.0
+  },
+  "zone_3050_3055": {
+    "progression": 10.0
+  },
+  "zone_3055_3060": {
+    "progression": 10.0
+  },
+  "zone_3060_3065": {
+    "progression": 10.0
+  },
+  "zone_3065_3070": {
+    "progression": 10.0
+  },
+  "zone_3070_3075": {
+    "progression": 10.0
+  },
+  "zone_3075_3080": {
+    "progression": 10.0
+  },
+  "zone_3080_3085": {
+    "progression": 10.0
+  },
+  "zone_3085_3090": {
+    "progression": 10.0
+  },
+  "zone_3090_3095": {
+    "progression": 10.0
+  },
+  "zone_3095_3100": {
+    "progression": 10.0
+  },
+  "zone_3100_3105": {
+    "progression": 10.0
+  },
+  "zone_3105_3110": {
+    "progression": 10.0
+  },
+  "zone_3110_3115": {
+    "progression": 10.0
+  },
+  "zone_3115_3120": {
+    "progression": 10.0
+  },
+  "zone_3120_3125": {
+    "progression": 10.0
+  },
+  "zone_3125_3130": {
+    "progression": 10.0
+  },
+  "zone_3130_3135": {
+    "progression": 10.0
+  },
+  "zone_3135_3140": {
+    "progression": 10.0
+  },
+  "zone_3140_3145": {
+    "progression": 10.0
+  },
+  "zone_3145_3150": {
+    "progression": 10.0
+  },
+  "zone_3150_3155": {
+    "progression": 10.0
+  },
+  "zone_3155_3160": {
+    "progression": 10.0
+  },
+  "zone_3160_3165": {
+    "progression": 10.0
+  },
+  "zone_3165_3170": {
+    "progression": 10.0
+  },
+  "zone_3170_3175": {
+    "progression": 10.0
+  },
+  "zone_3175_3180": {
+    "progression": 10.0
+  },
+  "zone_3180_3185": {
+    "progression": 10.0
+  },
+  "zone_3185_3190": {
+    "progression": 10.0
+  },
+  "zone_3190_3195": {
+    "progression": 10.0
+  },
+  "zone_3195_3200": {
+    "progression": 10.0
+  },
+  "zone_3200_3205": {
+    "progression": 10.0
+  },
+  "zone_3205_3210": {
+    "progression": 10.0
+  },
+  "zone_3210_3215": {
+    "progression": 10.0
+  },
+  "zone_3215_3220": {
+    "progression": 10.0
+  },
+  "zone_3220_3225": {
+    "progression": 10.0
+  },
+  "zone_3225_3230": {
+    "progression": 10.0
+  },
+  "zone_3230_3235": {
+    "progression": 10.0
+  },
+  "zone_3235_3240": {
+    "progression": 10.0
+  },
+  "zone_3240_3245": {
+    "progression": 10.0
+  },
+  "zone_3245_3250": {
+    "progression": 10.0
+  },
+  "zone_3250_3255": {
+    "progression": 10.0
+  },
+  "zone_3255_3260": {
+    "progression": 10.0
+  },
+  "zone_3260_3265": {
+    "progression": 10.0
+  },
+  "zone_3265_3270": {
+    "progression": 10.0
+  },
+  "zone_3270_3275": {
+    "progression": 10.0
+  },
+  "zone_3275_3280": {
+    "progression": 10.0
+  },
+  "zone_3280_3285": {
+    "progression": 10.0
+  },
+  "zone_3285_3290": {
+    "progression": 10.0
+  },
+  "zone_3290_3295": {
+    "progression": 10.0
+  },
+  "zone_3295_3300": {
+    "progression": 10.0
+  },
+  "zone_3300_3305": {
+    "progression": 10.0
+  },
+  "zone_3305_3310": {
+    "progression": 10.0
+  },
+  "zone_3310_3315": {
+    "progression": 10.0
+  },
+  "zone_3315_3320": {
+    "progression": 10.0
+  },
+  "zone_3320_3325": {
+    "progression": 10.0
+  },
+  "zone_3325_3330": {
+    "progression": 10.0
+  },
+  "zone_3330_3335": {
+    "progression": 10.0
+  },
+  "zone_3335_3340": {
+    "progression": 10.0
+  },
+  "zone_3340_3345": {
+    "progression": 10.0
+  },
+  "zone_3345_3350": {
+    "progression": 10.0
+  },
+  "zone_3350_3355": {
+    "progression": 10.0
+  },
+  "zone_3355_3360": {
+    "progression": 10.0
+  },
+  "zone_3360_3365": {
+    "progression": 10.0
+  },
+  "zone_3365_3370": {
+    "progression": 10.0
+  },
+  "zone_3370_3375": {
+    "progression": 10.0
+  },
+  "zone_3375_3380": {
+    "progression": 10.0
+  },
+  "zone_3380_3385": {
+    "progression": 10.0
+  },
+  "zone_3385_3390": {
+    "progression": 10.0
+  },
+  "zone_3390_3395": {
+    "progression": 10.0
+  },
+  "zone_3395_3400": {
+    "progression": 10.0
+  },
+  "zone_3400_3405": {
+    "progression": 10.0
+  },
+  "zone_3405_3410": {
+    "progression": 10.0
+  },
+  "zone_3410_3415": {
+    "progression": 10.0
+  },
+  "zone_3415_3420": {
+    "progression": 10.0
+  },
+  "zone_3420_3425": {
+    "progression": 10.0
+  },
+  "zone_3425_3430": {
+    "progression": 10.0
+  },
+  "zone_3430_3435": {
+    "progression": 10.0
+  },
+  "zone_3435_3440": {
+    "progression": 10.0
+  },
+  "zone_3440_3445": {
+    "progression": 10.0
+  },
+  "zone_3445_3450": {
+    "progression": 10.0
+  },
+  "zone_3450_3455": {
+    "progression": 10.0
+  },
+  "zone_3455_3460": {
+    "progression": 10.0
+  },
+  "zone_3460_3465": {
+    "progression": 10.0
+  },
+  "zone_3465_3470": {
+    "progression": 10.0
+  },
+  "zone_3470_3475": {
+    "progression": 10.0
+  },
+  "zone_3475_3480": {
+    "progression": 10.0
+  },
+  "zone_3480_3485": {
+    "progression": 10.0
+  },
+  "zone_3485_3490": {
+    "progression": 10.0
+  },
+  "zone_3490_3495": {
+    "progression": 10.0
+  },
+  "zone_3495_3500": {
+    "progression": 10.0
+  },
+  "zone_3500_3505": {
+    "progression": 10.0
+  },
+  "zone_3505_3510": {
+    "progression": 10.0
+  },
+  "zone_3510_3515": {
+    "progression": 10.0
+  },
+  "zone_3515_3520": {
+    "progression": 10.0
+  },
+  "zone_3520_3525": {
+    "progression": 10.0
+  },
+  "zone_3525_3530": {
+    "progression": 10.0
+  },
+  "zone_3530_3535": {
+    "progression": 10.0
+  },
+  "zone_3535_3540": {
+    "progression": 10.0
+  },
+  "zone_3540_3545": {
+    "progression": 10.0
+  },
+  "zone_3545_3550": {
+    "progression": 10.0
+  },
+  "zone_3550_3555": {
+    "progression": 10.0
+  },
+  "zone_3555_3560": {
+    "progression": 10.0
+  },
+  "zone_3560_3565": {
+    "progression": 10.0
+  },
+  "zone_3565_3570": {
+    "progression": 10.0
+  },
+  "zone_3570_3575": {
+    "progression": 10.0
+  },
+  "zone_3575_3580": {
+    "progression": 10.0
+  },
+  "zone_3580_3585": {
+    "progression": 10.0
+  },
+  "zone_3585_3590": {
+    "progression": 10.0
+  },
+  "zone_3590_3595": {
+    "progression": 10.0
+  },
+  "zone_3595_3600": {
+    "progression": 10.0
+  },
+  "zone_3600_3605": {
+    "progression": 10.0
+  },
+  "zone_3605_3610": {
+    "progression": 10.0
+  },
+  "zone_3610_3615": {
+    "progression": 10.0
+  },
+  "zone_3615_3620": {
+    "progression": 10.0
+  },
+  "zone_3620_3625": {
+    "progression": 10.0
+  },
+  "zone_3625_3630": {
+    "progression": 10.0
+  },
+  "zone_3630_3635": {
+    "progression": 10.0
+  },
+  "zone_3635_3640": {
+    "progression": 10.0
+  },
+  "zone_3640_3645": {
+    "progression": 10.0
+  },
+  "zone_3645_3650": {
+    "progression": 10.0
+  },
+  "zone_3650_3655": {
+    "progression": 10.0
+  },
+  "zone_3655_3660": {
+    "progression": 10.0
+  },
+  "zone_3660_3665": {
+    "progression": 10.0
+  },
+  "zone_3665_3670": {
+    "progression": 10.0
+  },
+  "zone_3670_3675": {
+    "progression": 10.0
+  },
+  "zone_3675_3680": {
+    "progression": 10.0
+  },
+  "zone_3680_3685": {
+    "progression": 10.0
+  },
+  "zone_3685_3690": {
+    "progression": 10.0
+  },
+  "zone_3690_3695": {
+    "progression": 10.0
+  },
+  "zone_3695_3700": {
+    "progression": 10.0
+  },
+  "zone_3700_3705": {
+    "progression": 10.0
+  },
+  "zone_3705_3710": {
+    "progression": 10.0
+  },
+  "zone_3710_3715": {
+    "progression": 10.0
+  },
+  "zone_3715_3720": {
+    "progression": 10.0
+  },
+  "zone_3720_3725": {
+    "progression": 10.0
+  },
+  "zone_3725_3730": {
+    "progression": 10.0
+  },
+  "zone_3730_3735": {
+    "progression": 10.0
+  },
+  "zone_3735_3740": {
+    "progression": 10.0
+  },
+  "zone_3740_3745": {
+    "progression": 10.0
+  },
+  "zone_3745_3750": {
+    "progression": 10.0
+  },
+  "zone_3750_3755": {
+    "progression": 10.0
+  },
+  "zone_3755_3760": {
+    "progression": 10.0
+  },
+  "zone_3760_3765": {
+    "progression": 10.0
+  },
+  "zone_3765_3770": {
+    "progression": 10.0
+  },
+  "zone_3770_3775": {
+    "progression": 10.0
+  },
+  "zone_3775_3780": {
+    "progression": 10.0
+  },
+  "zone_3780_3785": {
+    "progression": 10.0
+  },
+  "zone_3785_3790": {
+    "progression": 10.0
+  },
+  "zone_3790_3795": {
+    "progression": 10.0
+  },
+  "zone_3795_3800": {
+    "progression": 10.0
+  },
+  "zone_3800_3805": {
+    "progression": 10.0
+  },
+  "zone_3805_3810": {
+    "progression": 10.0
+  },
+  "zone_3810_3815": {
+    "progression": 10.0
+  },
+  "zone_3815_3820": {
+    "progression": 10.0
+  },
+  "zone_3820_3825": {
+    "progression": 10.0
+  },
+  "zone_3825_3830": {
+    "progression": 10.0
+  },
+  "zone_3830_3835": {
+    "progression": 10.0
+  },
+  "zone_3835_3840": {
+    "progression": 10.0
+  },
+  "zone_3840_3845": {
+    "progression": 10.0
+  },
+  "zone_3845_3850": {
+    "progression": 10.0
+  },
+  "zone_3850_3855": {
+    "progression": 10.0
+  },
+  "zone_3855_3860": {
+    "progression": 10.0
+  },
+  "zone_3860_3865": {
+    "progression": 10.0
+  },
+  "zone_3865_3870": {
+    "progression": 10.0
+  },
+  "zone_3870_3875": {
+    "progression": 10.0
+  },
+  "zone_3875_3880": {
+    "progression": 10.0
+  },
+  "zone_3880_3885": {
+    "progression": 10.0
+  },
+  "zone_3885_3890": {
+    "progression": 10.0
+  },
+  "zone_3890_3895": {
+    "progression": 10.0
+  },
+  "zone_3895_3900": {
+    "progression": 10.0
+  },
+  "zone_3900_3905": {
+    "progression": 10.0
+  },
+  "zone_3905_3910": {
+    "progression": 10.0
+  },
+  "zone_3910_3915": {
+    "progression": 10.0
+  },
+  "zone_3915_3920": {
+    "progression": 10.0
+  },
+  "zone_3920_3925": {
+    "progression": 10.0
+  },
+  "zone_3925_3930": {
+    "progression": 10.0
+  },
+  "zone_3930_3935": {
+    "progression": 10.0
+  },
+  "zone_3935_3940": {
+    "progression": 10.0
+  },
+  "zone_3940_3945": {
+    "progression": 10.0
+  },
+  "zone_3945_3950": {
+    "progression": 10.0
+  },
+  "zone_3950_3955": {
+    "progression": 10.0
+  },
+  "zone_3955_3960": {
+    "progression": 10.0
+  },
+  "zone_3960_3965": {
+    "progression": 10.0
+  },
+  "zone_3965_3970": {
+    "progression": 10.0
+  },
+  "zone_3970_3975": {
+    "progression": 10.0
+  },
+  "zone_3975_3980": {
+    "progression": 10.0
+  },
+  "zone_3980_3985": {
+    "progression": 10.0
+  },
+  "zone_3985_3990": {
+    "progression": 10.0
+  },
+  "zone_3990_3995": {
+    "progression": 10.0
+  },
+  "zone_3995_4000": {
+    "progression": 10.0
+  }
+}
